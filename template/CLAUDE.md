@@ -60,6 +60,7 @@ All engine settings (models, key env var names, output dir, default reference in
 ├── scripts/
 │   ├── generate.py                 ← Single-image generation (supports --dry_run)
 │   ├── generate_batch.py           ← Batch generation (50% cost, async)
+│   ├── recolor_region.sh           ← Local flat-color recolor, no API call (Rule 10)
 │   └── batch_manifest_example.json
 ├── {{SUBJECTS_DIR}}/
 │   ├── _template/                  ← Copy this for each new {{SUBJECT}}
@@ -171,7 +172,9 @@ Add `--dry_run` first to see exactly what will be sent. Each image is saved with
 **6b. Score against the prompt:** layout elements present, label style, isolation, text accuracy.
 **6c. Categorize:** 🟢 CORRECT (lock it) · 🟡 CLOSE · 🔴 WRONG · 🆕 NEW PROBLEM
 **6d. Update `lock_list.md`** with every confirmed-correct element. It only grows.
-**6e. Write `prompt_v{N}.txt`** in three sections:
+**6e. Before writing a new prompt, check Rule 10:** if every remaining issue is the color of a flat area, recolor it locally and skip the render.
+
+**6f. Write `prompt_v{N}.txt`** in three sections:
 
 ```
 ============================================================
@@ -207,6 +210,7 @@ Learned the hard way on Hardware Heritage. They transfer.
 7. **Anchor Colors.** When color drifts, add hex codes and comparative language ("vivid, NOT darker, NOT more muted") and anchor to the reference photo.
 8. **Hard-Code Over Describe.** Anything that must be consistent across the gallery (background, borders, fonts, box colors, corner placement) gets an exact hex/size/position in the gold prompt. "Nice clean background" drifts; "#F0EBE0 with #D0C8BC 1px grid at 32px" does not.
 9. **Cost Awareness.** Front-load thinking (audit, pre-flight, `--dry_run`) to avoid wasted calls. Use `--tier free` only for layout experiments where quality doesn't matter.
+10. **Edit Pixels, Don't Re-Render.** When a render is right except for the color of a flat area (a band, a box, a background, a label fill), don't spend a call asking the model to recolor it. A re-render redraws everything, so handwriting, fine geometry and composition can all change even when the lock list holds every other rule. Recolor the area locally with `scripts/recolor_region.sh` (`measure` finds the region, `fill` repaints it with one color or equal stripes) and inspect the edges zoomed in. Only regions of flat, solid color qualify; shape, text and detail changes still need a render.
 
 ---
 
