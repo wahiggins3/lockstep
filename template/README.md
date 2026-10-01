@@ -6,8 +6,10 @@ Claude writes the prompts; the Gemini image API renders; William reviews; the lo
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env   # or export GEMINI_API_KEY_PAID / GEMINI_API_KEY_FREE
+cp .env.example .env
 ```
+
+Then fill in your keys in `.env`, or export `GEMINI_API_KEY_PAID` / `GEMINI_API_KEY_FREE` instead.
 
 ## Quick Start
 
@@ -20,8 +22,10 @@ python3 scripts/generate.py \
   --prompt_file {{SUBJECTS_DIR}}/my_first_{{SUBJECT}}/prompt_v1.txt \
   --ref_image source_images/my_first_{{SUBJECT}}.png \
   --name "my_first_{{SUBJECT}}_v1" \
-  --tier paid --dry_run      # drop --dry_run to spend the API call
+  --tier paid --dry_run
 ```
+
+`--dry_run` shows exactly what would be sent without calling the API. Drop it to spend the call.
 
 Images land in `output/` (Stage 1 in `output/stage1/`), each with a `.json` sidecar recording the prompts and model used.
 

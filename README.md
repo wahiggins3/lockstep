@@ -17,6 +17,8 @@ Lockstep is the method that fixed this for **Hardware Heritage**, a series of mu
 
 There's also a **two-stage mode** for subjects the model barely knows. Stage 1 converts a real photo into the house style with nothing else on the canvas, and Stage 2 builds the full composition around that approved illustration.
 
+When a render is right except for the color of a flat area, Lockstep **edits the pixels instead of re-rendering**. A re-render redraws everything; a local recolor changes only what you asked for, and it's free.
+
 And there's a **failure log**. Every recurring model mistake (cream boxes instead of white, invented accessories, a "small" inset rendered huge) becomes a standing negative prompt, so no project has to learn it twice.
 
 Read **[PLAYBOOK.md](PLAYBOOK.md)** for why each piece exists and how to calibrate a new project.
@@ -46,6 +48,7 @@ botanical-atlas/
 ├── prompts/subject_kb.md      ← verified facts per subject (ground truth)
 ├── scripts/generate.py        ← one image; --dry_run shows exactly what will be sent
 ├── scripts/generate_batch.py  ← batch API, ~50% cost
+├── scripts/recolor_region.sh  ← recolor a flat area locally instead of re-rendering
 └── specimens/_template/       ← prompts, lock list, and notes for each subject
 ```
 

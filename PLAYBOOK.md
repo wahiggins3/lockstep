@@ -87,7 +87,24 @@ These are not backported to Hardware Heritage, following its own "don't retrofit
 
 ---
 
-## 6. Growing Lockstep
+## 6. The finishing move: edit pixels, don't re-render
+
+The lock list keeps the *rules* stable across renders, but it can't freeze the *exact drawing*. Every render redraws handwriting, small shapes and spacing from scratch. So once a render is right except for the color of a flat area, stop rendering.
+
+The Hardware Heritage logo is the case study:
+- **v2** was right except for a teal label band that needed to become retro stripes.
+- **v3**, a re-render asking only for the stripe change, got the stripes but redrew the lettering, flipped the direction of the tape strand, resized the window and dropped the white margin.
+- **The fix** was `recolor_region.sh` on v2: the band repainted pixel-for-pixel, with no API call and nothing else changed. Earlier attempts at the same logo took 14 tries across Gemini and ChatGPT over three days without a final; with Lockstep plus this edit it took three renders.
+
+```bash
+scripts/recolor_region.sh measure v2.png "#0F7083"
+scripts/recolor_region.sh fill v2.png v2_stripes.png 102 97 784 110 \
+  --radius 24 --round top "#FEC816" "#FE6812" "#FF1130" "#B10FD4" "#4D08B8"
+```
+
+It only works for flat, solid-color regions. Changes to shapes, text or detail still need a render. Always zoom in on the edges afterwards; rounded corners and leftover anti-aliasing are where it shows.
+
+## 7. Growing Lockstep
 
 - **Feed lessons back.** When a project teaches you something that isn't tied to its style (a new iteration rule or a new recurring model failure), add it to `template/CLAUDE.md` so the next construct starts with it.
 - **Graduate to skills.** After 2+ projects, wrap the audit, pre-flight and review steps as Claude Code skills (`/audit`, `/preflight`, `/review-render`) so the method can be run in any repo.
