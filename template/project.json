@@ -1,0 +1,18 @@
+{
+  "project_name": "{{PROJECT_NAME}}",
+  "project_slug": "{{PROJECT_SLUG}}",
+  "subject_noun": "{{SUBJECT}}",
+  "subjects_dir": "{{SUBJECTS_DIR}}",
+  "output_dir": "output",
+  "models": {
+    "paid": "gemini-3-pro-image-preview",
+    "free": "gemini-3.1-flash-image-preview",
+    "batch": "gemini-3.1-flash-image-preview"
+  },
+  "api_key_env": {
+    "paid": "GEMINI_API_KEY_PAID",
+    "free": "GEMINI_API_KEY_FREE"
+  },
+  "default_persona": "Act as the lead illustrator for {{PROJECT_NAME}}.",
+  "reference_instruction": "CRITICAL INSTRUCTION: Use the attached reference image for structural truth, color accuracy, and material reference. Render the {{SUBJECT}} exactly as it appears in the reference photo, but adapt it to the style defined in the system instructions."
+}

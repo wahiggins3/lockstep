@@ -1,0 +1,30 @@
+You are performing a STYLE CONVERSION for "{{PROJECT_NAME}}".
+
+YOUR ONLY JOB: Convert the attached reference photograph into [STYLE NORTH STAR]. Output ONLY the {{SUBJECT}} — nothing else. No layout. No labels. No text overlays.
+
+==============================================================
+STYLE
+==============================================================
+[Copy the rendering-mode section from the gold prompt verbatim.]
+
+==============================================================
+MATERIAL RENDERING — [{{SUBJECT}} name]
+==============================================================
+- [Materials, colors, hero detail]
+
+==============================================================
+COMPOSITION RULES — CRITICAL
+==============================================================
+- Output ONLY the {{SUBJECT}} on a SOLID WHITE background
+- Same angle as the source photo — do NOT rotate, recompose, or change perspective
+- Preserve EXACT proportions and placement of every feature in the source photo
+- The {{SUBJECT}} should fill approximately 80% of the canvas
+- Do NOT add text, labels, borders, grids, or decorative elements
+- Do NOT add accessories, props, or loose items
+
+==============================================================
+STRUCTURAL TRUTH — THE SOURCE PHOTO IS LAW
+==============================================================
+Every feature must appear exactly where it appears in the photo. You are RE-DRAWING the {{SUBJECT}} in a new style, not reimagining it. Do not move, add, or remove anything.
+
+[If a second reference image is attached: "The SECOND image is a STYLE reference only — match its rendering style, NOT its subject."]

@@ -1,0 +1,10 @@
+.env
+scripts/.env
+output/
+source_images/
+scripts/batch_requests_*.jsonl
+scripts/batch_job_*.json
+*.pyc
+__pycache__/
+.DS_Store
+._*

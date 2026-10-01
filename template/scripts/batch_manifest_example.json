@@ -1,0 +1,11 @@
+[
+  {
+    "name": "example_subject_STAGE1",
+    "sys_prompt_file": "{{SUBJECTS_DIR}}/example_subject/sys_prompt_stage1.txt",
+    "prompt_file": "{{SUBJECTS_DIR}}/example_subject/prompt_stage1_v1.txt",
+    "ref_image": "source_images/example_subject.png",
+    "ref_images": [
+      "output/previously_approved_style_reference.png"
+    ]
+  }
+]

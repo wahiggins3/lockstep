@@ -1,0 +1,10 @@
+[Paste the role, canvas HARD RULE, rendering mode, isolation rule, label HARD RULE,
+and layout HARD RULES from prompts/gold_prompt_v1.md VERBATIM, then add:]
+
+==============================================================
+MATERIAL & COLOR RENDERING — [{{SUBJECT}} name]
+==============================================================
+- [Primary material + exact color/hex + finish]
+- [Secondary materials]
+- [Hero detail that should catch the eye]
+- [Anything the model tends to exaggerate — say "subtle", then negate the exaggerated version]

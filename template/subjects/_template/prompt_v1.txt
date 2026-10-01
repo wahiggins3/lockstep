@@ -1,0 +1,28 @@
+Create a {{PROJECT_NAME}} image of the [{{SUBJECT}} name] ([year / identifier]).
+
+1. DESCRIPTION
+[Physical form, materials, colors — matched to the reference.]
+
+2. CAMERA ANGLE
+[Angle; what is visible; what is hidden.]
+
+3. SPATIAL CORRECTIONS
+[Explicit overrides for anything the model is likely to misplace. Use negations.]
+
+4. LABELS ([N] — visible features only)
+1. [LABEL TEXT] — points to [exact location]
+2. ...
+
+5. LABEL STYLE — HARD RULE
+[Copy verbatim from the gold prompt.]
+
+6. FIXED LAYOUT ELEMENTS
+[Each element: position + exact contents.]
+
+7. MATERIAL RENDERING
+[Repeat the key material notes.]
+
+8. FINAL REMINDERS
+- Isolation Rule: the {{SUBJECT}} only. NO accessories, NO loose items.
+- [Repeat the 2–3 rules most likely to be broken.]
+- The {{OUTPUT_TEST}} Test: [the question].

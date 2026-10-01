@@ -1,0 +1,9 @@
+Convert the attached photograph of the [{{SUBJECT}} name] into the {{PROJECT_NAME}} illustration style described in the system instructions.
+
+Key features to preserve exactly as photographed:
+- [feature + position]
+- [feature + position]
+
+Output: the {{SUBJECT}} only, solid white background, same angle as the photo.
+
+NOTE: Stage 1 is ONE SHOT. If the result is wrong, improve the source photo — do not write a v2 correction prompt.
