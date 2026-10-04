@@ -1,0 +1,40 @@
+IMAGES:
+- Image 1: aerial drone photo of the property (the canvas to edit).
+- Image 2: same photo with edit zones marked (placement guide only).
+- Image 3: architectural rendering of the building design to insert.
+
+EDIT A — REPLACE THE SHED (magenta box in Image 2):
+Remove the small green-roofed shed in the clearing in the middle-right of the
+photo. In its place build the two-story garage apartment shown in Image 3:
+- Single-slope (shed) roof, dark charcoal standing-seam metal, with thick
+  stained-cedar fascia and exposed timber brackets on the eaves.
+- Charcoal-gray horizontal lap siding; light-gray split-face stone base course.
+- ORIENTATION: the front of the building (Image 3's front: garage door, upper
+  window wall, and balcony deck) faces RIGHT (east), toward the new driveway.
+  The camera therefore sees the roof plus the south side wall (the wall nearest
+  the bottom of the photo) and the front face at a steep angle.
+- Ground floor front: one wide charcoal two-car garage door facing east.
+- Upper floor front: large black-framed windows and the balcony deck with thin
+  black cable railing on stained timber posts set on stone piers, also facing east.
+- Footprint 32 ft wide x 31 ft deep (nearly square). Two full stories, about
+  30 ft from the garage floor to the high edge of the roof, so it is noticeably
+  taller than the one-story foreground house. Low 3:12 single-slope roof.
+- Scale cues from the photo: about twice the length of the existing shed, and
+  slightly larger than the gray-roofed wing of the foreground house beside the
+  gravel lot. Keep it inside the magenta box; do not cut down the large trees
+  around the clearing. Tree crowns may overlap the roof edges.
+- It casts a soft two-story shadow consistent with the shadows of nearby trees.
+- Seat it on the existing grade with a small gravel apron in front of the garage door.
+
+EDIT B — NEW DRIVEWAY (yellow line in Image 2):
+A single-lane driveway, about 12 ft wide, from the garage apron running right
+(east) across the lawn along the yellow line, gently curving, and joining the
+paved road on the right side of the photo with a small flared apron at the road.
+Surface: compacted light-gray crushed gravel matching the gravel parking area at
+the bottom of the photo. Grass edges slightly worn, no curbs.
+
+FINAL REMINDERS:
+- Do not change anything outside zones A and B. Same camera, same trees, same houses.
+- Remove all markings. No magenta, no yellow, no text.
+- Photoreal drone photograph, not a 3D render: match the existing lighting,
+  shadows, grain, and color.
