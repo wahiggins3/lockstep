@@ -57,3 +57,10 @@ Then open it in [Claude Code](https://claude.com/claude-code), add your Gemini A
 - `pip install google-genai Pillow`
 - A Gemini API key with image-generation access
 - Claude Code (or any Claude interface that can read `CLAUDE.md`)
+
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
